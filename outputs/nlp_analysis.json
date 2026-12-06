@@ -1,0 +1,58 @@
+{
+  "applicationId": "cff462891cca6a8a44b78ed",
+  "roleTitle": "Senior Full Stack & Platform Engineer",
+  "extractedSkills": [
+    "algorithms",
+    "aws",
+    "bullmq",
+    "ci/cd",
+    "data structures",
+    "docker",
+    "gcp",
+    "git",
+    "graphql",
+    "jest",
+    "kubernetes",
+    "next.js",
+    "node",
+    "playwright",
+    "postgresql",
+    "prisma",
+    "python",
+    "react",
+    "redis",
+    "rest",
+    "typescript"
+  ],
+  "matchScore": 86,
+  "nlpMatch": {
+    "score": 86,
+    "matchedSkills": [
+      "algorithms",
+      "aws",
+      "ci/cd",
+      "data structures",
+      "docker",
+      "git",
+      "graphql",
+      "jest",
+      "next.js",
+      "node",
+      "playwright",
+      "postgresql",
+      "prisma",
+      "python",
+      "react",
+      "redis",
+      "rest",
+      "typescript"
+    ],
+    "missingSkills": [
+      "bullmq",
+      "gcp",
+      "kubernetes"
+    ],
+    "jdSkillCount": 21,
+    "resumeSkillCount": 23
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "totalApplications": 9,
+  "funnel": {
+    "SAVED": 1,
+    "APPLIED": 1,
+    "OA": 1,
+    "SCREEN": 1,
+    "TECH": 2,
+    "HM": 1,
+    "OFFER": 1,
+    "REJECT": 1,
+    "WITHDRAWN": 0,
+    "ACCEPTED": 0
+  },
+  "perWeek": [
+    {
+      "week": "2026-11-30",
+      "cnt": 9
+    }
+  ],
+  "metrics": {
+    "responseRatePct": 88,
+    "offerRatePct": 13
+  }
+}

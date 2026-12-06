@@ -1,0 +1,15 @@
+[2026-12-06T07:58:28.219Z] Starting Python NLP microservice...
+[2026-12-06T07:58:28.943Z] [NLP] NLP service listening on http://127.0.0.1:8091
+[2026-12-06T07:58:29.124Z] NLP microservice is healthy.
+[2026-12-06T07:58:29.219Z] Local API + Web UI server listening on http://127.0.0.1:3091
+[2026-12-06T07:58:29.419Z] CHECK [PASS] Auth Register & JWT: User yashaswini@jobtracker.local created
+[2026-12-06T07:58:29.591Z] CHECK [PASS] Auth Login: JWT verified on login
+[2026-12-06T07:58:29.869Z] CHECK [PASS] CSV Bulk Import: Imported 8 applications from CSV
+[2026-12-06T07:58:29.895Z] CHECK [PASS] Quick Add URL + JD Auto-Fill: Senior Full Stack & Platform Engineer @ Acme Cloud
+[2026-12-06T07:58:29.927Z] CHECK [PASS] NLP Keyword Extraction & Match Score: Extracted 21 skills, match score 86%
+[2026-12-06T07:58:29.946Z] CHECK [PASS] Stage Update: Moved stage SAVED -> TECH
+[2026-12-06T07:58:29.989Z] CHECK [PASS] Tasks & 30m-Prior ICS Reminder Generation: ICS saved at reminder-c298d8611be2b629d5bd031.ics
+[2026-12-06T07:58:30.035Z] CHECK [PASS] Contacts, Notes & Document Upload: Uploaded Yashaswini_Resume.txt
+[2026-12-06T07:58:30.076Z] CHECK [PASS] Search & Application Hydration: Total applications: 9
+[2026-12-06T07:58:30.085Z] CHECK [PASS] Reports & Analytics Summary: Response rate: 88%, Offer rate: 13%
+[2026-12-06T07:58:30.087Z] All 10/10 E2E checks passed!

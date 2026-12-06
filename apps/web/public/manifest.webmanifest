@@ -1,0 +1,9 @@
+{
+  "name": "Job Application Tracker Portal",
+  "short_name": "JobTracker",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "description": "Track job applications, interview pipelines, tasks, ICS reminders, and analytics."
+}

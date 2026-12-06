@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JobTrackerPortal//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:c8cb811d6c5145869a9dc7d@jobtracker.local
+DTSTAMP:20261206T075829Z
+DTSTART:20261209T075829Z
+DTEND:20261209T082829Z
+SUMMARY:Job Tracker: Follow-up thank you email to hiring manager
+DESCRIPTION:Senior Full Stack & Platform Engineer @ Acme Cloud
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Follow-up thank you email to hiring manager
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+{
+  "name": "job-application-tracker-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Job Application Tracker Portal with Next.js, NestJS, Prisma, BullMQ/Redis, FastAPI NLP, and ICS reminders",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:local": "node local-runner/server.mjs",
+    "e2e:local": "node local-runner/run_e2e.mjs",
+    "docker:up": "docker compose -f infra/docker-compose.yml up --build",
+    "docker:down": "docker compose -f infra/docker-compose.yml down"
+  }
+}

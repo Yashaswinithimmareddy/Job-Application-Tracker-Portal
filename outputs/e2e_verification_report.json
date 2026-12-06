@@ -1,0 +1,62 @@
+{
+  "executedAt": "2026-12-06T07:58:30.087Z",
+  "runtime": {
+    "node": "v22.23.4",
+    "platform": "win32"
+  },
+  "totalChecks": 10,
+  "passedChecks": 10,
+  "failedChecks": 0,
+  "checks": [
+    {
+      "name": "Auth Register & JWT",
+      "passed": true,
+      "details": "User yashaswini@jobtracker.local created"
+    },
+    {
+      "name": "Auth Login",
+      "passed": true,
+      "details": "JWT verified on login"
+    },
+    {
+      "name": "CSV Bulk Import",
+      "passed": true,
+      "details": "Imported 8 applications from CSV"
+    },
+    {
+      "name": "Quick Add URL + JD Auto-Fill",
+      "passed": true,
+      "details": "Senior Full Stack & Platform Engineer @ Acme Cloud"
+    },
+    {
+      "name": "NLP Keyword Extraction & Match Score",
+      "passed": true,
+      "details": "Extracted 21 skills, match score 86%"
+    },
+    {
+      "name": "Stage Update",
+      "passed": true,
+      "details": "Moved stage SAVED -> TECH"
+    },
+    {
+      "name": "Tasks & 30m-Prior ICS Reminder Generation",
+      "passed": true,
+      "details": "ICS saved at reminder-c298d8611be2b629d5bd031.ics"
+    },
+    {
+      "name": "Contacts, Notes & Document Upload",
+      "passed": true,
+      "details": "Uploaded Yashaswini_Resume.txt"
+    },
+    {
+      "name": "Search & Application Hydration",
+      "passed": true,
+      "details": "Total applications: 9"
+    },
+    {
+      "name": "Reports & Analytics Summary",
+      "passed": true,
+      "details": "Response rate: 88%, Offer rate: 13%"
+    }
+  ]
+}

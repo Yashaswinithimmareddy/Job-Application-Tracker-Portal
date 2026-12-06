@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Tracker Portal</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; }
+    header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .board { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+    .col { background: #f1f5f9; border-radius: 12px; padding: 12px; }
+    .col h3 { font-size: 13px; margin: 0 0 10px; color: #334155; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px; margin-bottom: 8px; cursor: pointer; }
+    .card:hover { box-shadow: 0 2px 8px rgba(15,23,42,0.08); }
+    .pill { display: inline-block; font-size: 11px; background: #dbeafe; color: #1d4ed8; padding: 2px 6px; border-radius: 999px; margin: 2px 2px 0 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Job Application Tracker Portal</strong>
+    <span style="font-size: 13px; color: #64748b;">Local Standalone Runtime</span>
+  </header>
+  <div id="app" class="board"></div>
+  <script>
+    async function boot() {
+      const token = localStorage.getItem('jt_token');
+      if (!token) {
+        document.getElementById('app').innerHTML = '<div style="padding:24px;background:#fff;border-radius:12px;border:1px solid #e2e8f0;">Use <code>POST /auth/login</code> or run <code>node local-runner/run_e2e.mjs</code> to seed demo credentials.</div>';
+        return;
+      }
+      const res = await fetch('/applications', { headers: { Authorization: 'Bearer ' + token } });
+      const apps = await res.json();
+      const stages = ['SAVED','APPLIED','OA','SCREEN','TECH','HM','OFFER','REJECT'];
+      document.getElementById('app').innerHTML = stages.map(s => {
+        const items = apps.filter(a => a.stage === s);
+        return `<div class="col"><h3>${s} (${items.length})</h3>${items.map(a => `<div class="card"><div><b>${a.roleTitle}</b></div><div style="font-size:12px;color:#64748b">${a.company?.name || ''} • ${a.location || '-'}</div><div>${(a.skills||[]).map(sk => `<span class="pill">${sk}</span>`).join('')}</div></div>`).join('')}</div>`;
+      }).join('');
+    }
+    boot();
+  </script>
+</body>
+</html>

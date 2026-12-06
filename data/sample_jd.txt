@@ -1,0 +1,12 @@
+Senior Full Stack & Platform Engineer at Acme Cloud
+Location: Bangalore / Remote
+Source: LinkedIn
+
+About the Role:
+We are looking for a backend-leaning Full Stack Engineer to build scalable APIs and real-time workflow pipelines.
+
+Required Skills:
+- Strong proficiency in TypeScript, Node, React, Next.js, and Python
+- Experience with PostgreSQL, Prisma, Redis, BullMQ, and REST / GraphQL APIs
+- Hands-on experience deploying microservices using Docker and Kubernetes on AWS or GCP
+- Familiarity with CI/CD, Git, Data Structures, Algorithms, and automated testing (Jest / Playwright)

@@ -1,0 +1,597 @@
+{
+  "authRegister": {
+    "user": {
+      "id": "c77581524e2c5bf1138b179",
+      "email": "yashaswini@jobtracker.local",
+      "name": "Yashaswini Reddy",
+      "createdAt": "2026-12-06T07:58:29.242Z"
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjNzc1ODE1MjRlMmM1YmYxMTM4YjE3OSIsImVtYWlsIjoieWFzaGFzd2luaUBqb2J0cmFja2VyLmxvY2FsIiwiaWF0IjoxNzk2NTQzOTA5fQ.mgMtAfpuhQCgiknuKdsJfx9IMMxFVtawLHo-_wDBlww"
+  },
+  "authLogin": {
+    "user": {
+      "id": "c77581524e2c5bf1138b179",
+      "email": "yashaswini@jobtracker.local",
+      "name": "Yashaswini Reddy",
+      "createdAt": "2026-12-06T07:58:29.242Z"
+    },
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjNzc1ODE1MjRlMmM1YmYxMTM4YjE3OSIsImVtYWlsIjoieWFzaGFzd2luaUBqb2J0cmFja2VyLmxvY2FsIiwiaWF0IjoxNzk2NTQzOTA5fQ.mgMtAfpuhQCgiknuKdsJfx9IMMxFVtawLHo-_wDBlww"
+  },
+  "csvImport": {
+    "imported": 8
+  },
+  "quickAdd": {
+    "id": "cff462891cca6a8a44b78ed",
+    "userId": "c77581524e2c5bf1138b179",
+    "companyId": "ccdf0f4e0d955ba2893999f",
+    "roleTitle": "Senior Full Stack & Platform Engineer",
+    "location": "Bangalore / Remote",
+    "source": "LinkedIn",
+    "url": "https://acmecloud.io/careers/senior-fullstack",
+    "salaryNote": null,
+    "stage": "SAVED",
+    "statusNote": null,
+    "jdText": "Senior Full Stack & Platform Engineer at Acme Cloud\nLocation: Bangalore / Remote\nSource: LinkedIn\n\nAbout the Role:\nWe are looking for a backend-leaning Full Stack Engineer to build scalable APIs and real-time workflow pipelines.\n\nRequired Skills:\n- Strong proficiency in TypeScript, Node, React, Next.js, and Python\n- Experience with PostgreSQL, Prisma, Redis, BullMQ, and REST / GraphQL APIs\n- Hands-on experience deploying microservices using Docker and Kubernetes on AWS or GCP\n- Familiarity with CI/CD, Git, Data Structures, Algorithms, and automated testing (Jest / Playwright)\n",
+    "skillsJson": "[]",
+    "tagsJson": "[\"quick-add\"]",
+    "matchScore": null,
+    "createdAt": "2026-12-06T07:58:29.876Z",
+    "updatedAt": "2026-12-06T07:58:29.876Z",
+    "skills": [],
+    "tags": [
+      "quick-add"
+    ],
+    "company": {
+      "id": "ccdf0f4e0d955ba2893999f",
+      "name": "Acme Cloud",
+      "website": null,
+      "location": "Bangalore / Remote",
+      "notes": null
+    },
+    "tasks": [],
+    "docs": [],
+    "notes": []
+  },
+  "nlpExtractAndMatch": {
+    "id": "cff462891cca6a8a44b78ed",
+    "userId": "c77581524e2c5bf1138b179",
+    "companyId": "ccdf0f4e0d955ba2893999f",
+    "roleTitle": "Senior Full Stack & Platform Engineer",
+    "location": "Bangalore / Remote",
+    "source": "LinkedIn",
+    "url": "https://acmecloud.io/careers/senior-fullstack",
+    "salaryNote": null,
+    "stage": "SAVED",
+    "statusNote": null,
+    "jdText": "Senior Full Stack & Platform Engineer at Acme Cloud\nLocation: Bangalore / Remote\nSource: LinkedIn\n\nAbout the Role:\nWe are looking for a backend-leaning Full Stack Engineer to build scalable APIs and real-time workflow pipelines.\n\nRequired Skills:\n- Strong proficiency in TypeScript, Node, React, Next.js, and Python\n- Experience with PostgreSQL, Prisma, Redis, BullMQ, and REST / GraphQL APIs\n- Hands-on experience deploying microservices using Docker and Kubernetes on AWS or GCP\n- Familiarity with CI/CD, Git, Data Structures, Algorithms, and automated testing (Jest / Playwright)\n",
+    "skillsJson": "[\"algorithms\",\"aws\",\"bullmq\",\"ci/cd\",\"data structures\",\"docker\",\"gcp\",\"git\",\"graphql\",\"jest\",\"kubernetes\",\"next.js\",\"node\",\"playwright\",\"postgresql\",\"prisma\",\"python\",\"react\",\"redis\",\"rest\",\"typescript\"]",
+    "tagsJson": "[\"quick-add\"]",
+    "matchScore": 86,
+    "createdAt": "2026-12-06T07:58:29.876Z",
+    "updatedAt": "2026-12-06T07:58:29.913Z",
+    "skills": [
+      "algorithms",
+      "aws",
+      "bullmq",
+      "ci/cd",
+      "data structures",
+      "docker",
+      "gcp",
+      "git",
+      "graphql",
+      "jest",
+      "kubernetes",
+      "next.js",
+      "node",
+      "playwright",
+      "postgresql",
+      "prisma",
+      "python",
+      "react",
+      "redis",
+      "rest",
+      "typescript"
+    ],
+    "tags": [
+      "quick-add"
+    ],
+    "company": {
+      "id": "ccdf0f4e0d955ba2893999f",
+      "name": "Acme Cloud",
+      "website": null,
+      "location": "Bangalore / Remote",
+      "notes": null
+    },
+    "tasks": [],
+    "docs": [],
+    "notes": [],
+    "nlpMatch": {
+      "score": 86,
+      "matchedSkills": [
+        "algorithms",
+        "aws",
+        "ci/cd",
+        "data structures",
+        "docker",
+        "git",
+        "graphql",
+        "jest",
+        "next.js",
+        "node",
+        "playwright",
+        "postgresql",
+        "prisma",
+        "python",
+        "react",
+        "redis",
+        "rest",
+        "typescript"
+      ],
+      "missingSkills": [
+        "bullmq",
+        "gcp",
+        "kubernetes"
+      ],
+      "jdSkillCount": 21,
+      "resumeSkillCount": 23
+    }
+  },
+  "stageUpdate": {
+    "id": "cff462891cca6a8a44b78ed",
+    "userId": "c77581524e2c5bf1138b179",
+    "companyId": "ccdf0f4e0d955ba2893999f",
+    "roleTitle": "Senior Full Stack & Platform Engineer",
+    "location": "Bangalore / Remote",
+    "source": "LinkedIn",
+    "url": "https://acmecloud.io/careers/senior-fullstack",
+    "salaryNote": null,
+    "stage": "TECH",
+    "statusNote": "Recruiter screen passed; technical round scheduled",
+    "jdText": "Senior Full Stack & Platform Engineer at Acme Cloud\nLocation: Bangalore / Remote\nSource: LinkedIn\n\nAbout the Role:\nWe are looking for a backend-leaning Full Stack Engineer to build scalable APIs and real-time workflow pipelines.\n\nRequired Skills:\n- Strong proficiency in TypeScript, Node, React, Next.js, and Python\n- Experience with PostgreSQL, Prisma, Redis, BullMQ, and REST / GraphQL APIs\n- Hands-on experience deploying microservices using Docker and Kubernetes on AWS or GCP\n- Familiarity with CI/CD, Git, Data Structures, Algorithms, and automated testing (Jest / Playwright)\n",
+    "skillsJson": "[\"algorithms\",\"aws\",\"bullmq\",\"ci/cd\",\"data structures\",\"docker\",\"gcp\",\"git\",\"graphql\",\"jest\",\"kubernetes\",\"next.js\",\"node\",\"playwright\",\"postgresql\",\"prisma\",\"python\",\"react\",\"redis\",\"rest\",\"typescript\"]",
+    "tagsJson": "[\"quick-add\"]",
+    "matchScore": 86,
+    "createdAt": "2026-12-06T07:58:29.876Z",
+    "updatedAt": "2026-12-06T07:58:29.935Z",
+    "skills": [
+      "algorithms",
+      "aws",
+      "bullmq",
+      "ci/cd",
+      "data structures",
+      "docker",
+      "gcp",
+      "git",
+      "graphql",
+      "jest",
+      "kubernetes",
+      "next.js",
+      "node",
+      "playwright",
+      "postgresql",
+      "prisma",
+      "python",
+      "react",
+      "redis",
+      "rest",
+      "typescript"
+    ],
+    "tags": [
+      "quick-add"
+    ],
+    "company": {
+      "id": "ccdf0f4e0d955ba2893999f",
+      "name": "Acme Cloud",
+      "website": null,
+      "location": "Bangalore / Remote",
+      "notes": null
+    },
+    "tasks": [],
+    "docs": [],
+    "notes": []
+  },
+  "tasks": [
+    {
+      "id": "c298d8611be2b629d5bd031",
+      "applicationId": "cff462891cca6a8a44b78ed",
+      "title": "System Design & API Architecture Round",
+      "dueAt": "2026-12-07T07:58:29.946Z",
+      "done": false,
+      "icsPath": "c:\\Users\\yashaswini reddy\\Downloads\\yashfile\\job-application-tracker-portal\\outputs\\ics_reminders\\reminder-c298d8611be2b629d5bd031.ics",
+      "createdAt": "2026-12-06T07:58:29.955Z"
+    },
+    {
+      "id": "c8cb811d6c5145869a9dc7d",
+      "applicationId": "cff462891cca6a8a44b78ed",
+      "title": "Follow-up thank you email to hiring manager",
+      "dueAt": "2026-12-09T07:58:29.946Z",
+      "done": false,
+      "icsPath": "c:\\Users\\yashaswini reddy\\Downloads\\yashfile\\job-application-tracker-portal\\outputs\\ics_reminders\\reminder-c8cb811d6c5145869a9dc7d.ics",
+      "createdAt": "2026-12-06T07:58:29.971Z"
+    }
+  ],
+  "contact": {
+    "id": "cce0ef2af7b0df3bb97be24",
+    "userId": "c77581524e2c5bf1138b179",
+    "companyId": "ccdf0f4e0d955ba2893999f",
+    "name": "Elena Vance",
+    "email": "elena@acmecloud.io",
+    "phone": null,
+    "title": "Engineering Recruiter",
+    "notes": "Met at campus career fair"
+  },
+  "note": {
+    "id": "c0a83efd263512fb7789f34",
+    "applicationId": "cff462891cca6a8a44b78ed",
+    "content": "Discussed NestJS microservices, BullMQ queues, and AWS ECS deployment.",
+    "createdAt": "2026-12-06T07:58:30.006Z"
+  },
+  "document": {
+    "id": "cb8b79911df03913345022a",
+    "applicationId": "cff462891cca6a8a44b78ed",
+    "kind": "resume",
+    "filename": "Yashaswini_Resume.txt",
+    "url": "/uploads/c77581524e2c5bf1138b179/cff462891cca6a8a44b78ed/1796543910020-Yashaswini_Resume.txt",
+    "sizeBytes": 348,
+    "mimeType": "text/plain",
+    "createdAt": "2026-12-06T07:58:30.022Z"
+  },
+  "applications": [
+    {
+      "id": "cff462891cca6a8a44b78ed",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "ccdf0f4e0d955ba2893999f",
+      "roleTitle": "Senior Full Stack & Platform Engineer",
+      "location": "Bangalore / Remote",
+      "source": "LinkedIn",
+      "url": "https://acmecloud.io/careers/senior-fullstack",
+      "salaryNote": null,
+      "stage": "TECH",
+      "statusNote": "Recruiter screen passed; technical round scheduled",
+      "jdText": "Senior Full Stack & Platform Engineer at Acme Cloud\nLocation: Bangalore / Remote\nSource: LinkedIn\n\nAbout the Role:\nWe are looking for a backend-leaning Full Stack Engineer to build scalable APIs and real-time workflow pipelines.\n\nRequired Skills:\n- Strong proficiency in TypeScript, Node, React, Next.js, and Python\n- Experience with PostgreSQL, Prisma, Redis, BullMQ, and REST / GraphQL APIs\n- Hands-on experience deploying microservices using Docker and Kubernetes on AWS or GCP\n- Familiarity with CI/CD, Git, Data Structures, Algorithms, and automated testing (Jest / Playwright)\n",
+      "skillsJson": "[\"algorithms\",\"aws\",\"bullmq\",\"ci/cd\",\"data structures\",\"docker\",\"gcp\",\"git\",\"graphql\",\"jest\",\"kubernetes\",\"next.js\",\"node\",\"playwright\",\"postgresql\",\"prisma\",\"python\",\"react\",\"redis\",\"rest\",\"typescript\"]",
+      "tagsJson": "[\"quick-add\"]",
+      "matchScore": 86,
+      "createdAt": "2026-12-06T07:58:29.876Z",
+      "updatedAt": "2026-12-06T07:58:29.935Z",
+      "skills": [
+        "algorithms",
+        "aws",
+        "bullmq",
+        "ci/cd",
+        "data structures",
+        "docker",
+        "gcp",
+        "git",
+        "graphql",
+        "jest",
+        "kubernetes",
+        "next.js",
+        "node",
+        "playwright",
+        "postgresql",
+        "prisma",
+        "python",
+        "react",
+        "redis",
+        "rest",
+        "typescript"
+      ],
+      "tags": [
+        "quick-add"
+      ],
+      "company": {
+        "id": "ccdf0f4e0d955ba2893999f",
+        "name": "Acme Cloud",
+        "website": null,
+        "location": "Bangalore / Remote",
+        "notes": null
+      },
+      "tasks": [
+        {
+          "id": "c298d8611be2b629d5bd031",
+          "applicationId": "cff462891cca6a8a44b78ed",
+          "title": "System Design & API Architecture Round",
+          "dueAt": "2026-12-07T07:58:29.946Z",
+          "done": false,
+          "icsPath": "c:\\Users\\yashaswini reddy\\Downloads\\yashfile\\job-application-tracker-portal\\outputs\\ics_reminders\\reminder-c298d8611be2b629d5bd031.ics",
+          "createdAt": "2026-12-06T07:58:29.955Z"
+        },
+        {
+          "id": "c8cb811d6c5145869a9dc7d",
+          "applicationId": "cff462891cca6a8a44b78ed",
+          "title": "Follow-up thank you email to hiring manager",
+          "dueAt": "2026-12-09T07:58:29.946Z",
+          "done": false,
+          "icsPath": "c:\\Users\\yashaswini reddy\\Downloads\\yashfile\\job-application-tracker-portal\\outputs\\ics_reminders\\reminder-c8cb811d6c5145869a9dc7d.ics",
+          "createdAt": "2026-12-06T07:58:29.971Z"
+        }
+      ],
+      "docs": [
+        {
+          "id": "cb8b79911df03913345022a",
+          "applicationId": "cff462891cca6a8a44b78ed",
+          "kind": "resume",
+          "filename": "Yashaswini_Resume.txt",
+          "url": "/uploads/c77581524e2c5bf1138b179/cff462891cca6a8a44b78ed/1796543910020-Yashaswini_Resume.txt",
+          "sizeBytes": 348,
+          "mimeType": "text/plain",
+          "createdAt": "2026-12-06T07:58:30.022Z"
+        }
+      ],
+      "notes": [
+        {
+          "id": "c0a83efd263512fb7789f34",
+          "applicationId": "cff462891cca6a8a44b78ed",
+          "content": "Discussed NestJS microservices, BullMQ queues, and AWS ECS deployment.",
+          "createdAt": "2026-12-06T07:58:30.006Z"
+        }
+      ]
+    },
+    {
+      "id": "c88035e5c1e78205b567bc0",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "cedecfa9406370c667eba48",
+      "roleTitle": "Backend Software Engineer",
+      "location": "San Francisco CA",
+      "source": "LinkedIn",
+      "url": "https://stripe.com/jobs/listing/backend-swe/101",
+      "salaryNote": "$175k - $205k",
+      "stage": "APPLIED",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "cedecfa9406370c667eba48",
+        "name": "Stripe",
+        "website": null,
+        "location": "San Francisco CA",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c32cad147a84685186d01ae",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "c67d5f4a13a80409c0b4d63",
+      "roleTitle": "Full Stack Engineer",
+      "location": "Remote",
+      "source": "Careers Page",
+      "url": "https://vercel.com/careers/fullstack-202",
+      "salaryNote": "$165k - $195k",
+      "stage": "TECH",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "c67d5f4a13a80409c0b4d63",
+        "name": "Vercel",
+        "website": null,
+        "location": "Remote",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c86ca2feeab2ca81ad0a00b",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "c4dd2658ccc88ec5db7c918",
+      "roleTitle": "Distributed Systems Engineer",
+      "location": "New York NY",
+      "source": "Referral",
+      "url": "https://careers.datadoghq.com/detail/303",
+      "salaryNote": "$180k - $210k",
+      "stage": "OA",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "c4dd2658ccc88ec5db7c918",
+        "name": "Datadog",
+        "website": null,
+        "location": "New York NY",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c4d7ddfd61757ca2002d04e",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "ccfe53e97db38e1b5acebaf",
+      "roleTitle": "Product Engineer",
+      "location": "Remote",
+      "source": "Direct",
+      "url": "https://linear.app/careers/product-eng-404",
+      "salaryNote": "$170k - $200k",
+      "stage": "SCREEN",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "ccfe53e97db38e1b5acebaf",
+        "name": "Linear",
+        "website": null,
+        "location": "Remote",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "cdfc1bfc1e99857b396e1b1",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "c052ec5d03ba4b4491114c1",
+      "roleTitle": "Infrastructure Engineer",
+      "location": "San Francisco CA",
+      "source": "LinkedIn",
+      "url": "https://figma.com/careers/infra-505",
+      "salaryNote": "$190k - $225k",
+      "stage": "OFFER",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "c052ec5d03ba4b4491114c1",
+        "name": "Figma",
+        "website": null,
+        "location": "San Francisco CA",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c1c42d4ad2edeef780d8f96",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "cca85176c6ad4d8b7701d6d",
+      "roleTitle": "Software Engineer New Grad",
+      "location": "Seattle WA",
+      "source": "University Portal",
+      "url": "https://careers.airbnb.com/positions/606",
+      "salaryNote": "$155k - $175k",
+      "stage": "REJECT",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "cca85176c6ad4d8b7701d6d",
+        "name": "Airbnb",
+        "website": null,
+        "location": "Seattle WA",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c9cc094d5858d027f1b21ce",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "c4d1d22564fb932b0ca5ee9",
+      "roleTitle": "Applied AI Engineer",
+      "location": "San Francisco CA",
+      "source": "Referral",
+      "url": "https://anthropic.com/careers/applied-ai-707",
+      "salaryNote": "$210k - $260k",
+      "stage": "HM",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "c4d1d22564fb932b0ca5ee9",
+        "name": "Anthropic",
+        "website": null,
+        "location": "San Francisco CA",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    },
+    {
+      "id": "c8cfeb4b78e97c061b2e395",
+      "userId": "c77581524e2c5bf1138b179",
+      "companyId": "c66d686cf9774b7038e5c3b",
+      "roleTitle": "Systems Engineer",
+      "location": "Austin TX",
+      "source": "Careers Page",
+      "url": "https://cloudflare.com/careers/systems-808",
+      "salaryNote": "$150k - $180k",
+      "stage": "SAVED",
+      "statusNote": null,
+      "jdText": null,
+      "skillsJson": "[]",
+      "tagsJson": "[]",
+      "matchScore": null,
+      "createdAt": "2026-12-06T07:58:29.610Z",
+      "updatedAt": "2026-12-06T07:58:29.610Z",
+      "skills": [],
+      "tags": [],
+      "company": {
+        "id": "c66d686cf9774b7038e5c3b",
+        "name": "Cloudflare",
+        "website": null,
+        "location": "Austin TX",
+        "notes": null
+      },
+      "tasks": [],
+      "docs": [],
+      "notes": []
+    }
+  ],
+  "reportsSummary": {
+    "totalApplications": 9,
+    "funnel": {
+      "SAVED": 1,
+      "APPLIED": 1,
+      "OA": 1,
+      "SCREEN": 1,
+      "TECH": 2,
+      "HM": 1,
+      "OFFER": 1,
+      "REJECT": 1,
+      "WITHDRAWN": 0,
+      "ACCEPTED": 0
+    },
+    "perWeek": [
+      {
+        "week": "2026-11-30",
+        "cnt": 9
+      }
+    ],
+    "metrics": {
+      "responseRatePct": 88,
+      "offerRatePct": 13
+    }
+  }
+}
